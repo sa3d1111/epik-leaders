@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,500;1,14..32,500&display=swap');
+.hero-section{
+    display: flex;
+    flex-direction: column;
+    background-color: #0A1D37;
+    align-items: center;
+    /*height: 200px;*/
+    padding:10px 0 0 10px;
+}
+.badge{
+    margin-top : 10px;
+    width: fit-content;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: #D91E2A;
+    border-radius: 19px;
+}
+.badge p{
+    text-align: center;
+    font-style: normal;
+}
+.hero-section h1{
+    font-family: 'Inter';
+    font-size: 45px;
+    color: white;
+    text-align : center;
+}
+.hero-section p{
+    margin-top: 10px;
+    text-align: center;
+    color: white;
+    font-family: 'Inter';
+    font-size: '20px';
+}

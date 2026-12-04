@@ -1,9 +1,28 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
-body{
-    background-color: #F8FAFC;
+
+#apropos {
+    
+    background-color: linear-gradient(180deg, #F8FAFC 0%, #E2E8F0 100%);
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    overflow: hidden;
+    scroll-margin-top: 88px;
 }
-#apropos h1{
+.apropos-inner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 90px;
+  transform: scale(1.15);
+  transform-origin: center center;
+}
+.apropos-inner h1{
     text-align: center;
     color: #D91E2A;
     font-family: 'Montserrat', sans-serif;
@@ -12,3 +31,72 @@ body{
     letter-spacing: 2px;
     text-transform: uppercase;
 }
+.apropos-inner h2{
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 36px;
+    font-family: 700;
+    margin-top: 12px;
+    color: #0A1D37;
+}
+.apropos-inner p{
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    color : #334155;
+    font-size: 17px;
+    line-height: 1.65;
+    max-width: 720px;
+    margin-top: -20px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+    max-width: 1140px;
+    margin: 48px auto 0;
+}
+.card1, .card2, .card3{
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 32px 24px;
+    border-top: 4px solid #D91E2A;
+    cursor: pointer;
+    text-align: center;
+}
+.card1 h1{
+    color: #0A1D37;
+    font-family: 'Montserrat',sans-serif;
+    font-weight: bold;
+}
+.card1 p{
+    color : #0A1D37;
+    font-family: 'Inter',sans-serif;
+}
+.card2 h1{
+    color: #0A1D37;
+    font-family: 'Montserrat',sans-serif;
+    font-weight: bold;
+}
+.card2 p{
+    color : #0A1D37;
+    font-family: 'Inter',sans-serif;
+}
+.card3 h1{
+    color: #0A1D37;
+    font-family: 'Montserrat',sans-serif;
+    font-weight: bold;
+}
+.card3 p{
+    color : #0A1D37;
+    font-family: 'Inter',sans-serif;
+}
+.active{
+    background-color: #FFFFFF;
+    border-color: #D91E2A;
+    border-top: 4px solid #D91E2A;
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(10, 29, 55, 0.12);
+}
+
+

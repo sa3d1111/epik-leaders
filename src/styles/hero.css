@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;1,14..32,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 .hero-section{
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -10,8 +11,8 @@
     background-repeat: no-repeat;
     align-items: center;
     /*height: 200px;*/
-    min-height: calc(100vh - 135px);
-    padding:10px 0 0 60px;
+    min-height: 100vh;
+    padding:88px 0 0 60px;
 }
 .badge {
     display: flex;

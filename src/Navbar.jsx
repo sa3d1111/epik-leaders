@@ -11,7 +11,7 @@ function Navbar() {
           <a href="#">Accueil</a>
         </h1>
         <h1>
-          <a href="#">À propos</a>
+          <a href="#apropos">À propos</a>
         </h1>
         <h1>
           <a href="#">Événements</a>
@@ -26,12 +26,12 @@ function Navbar() {
       </div>
         
         <div className="btn">
-           <h1>
+           <p className='btn-hover'>
             <a href='#'>Nous Rejoindre</a>
-           </h1>
+           </p>
         </div>
     </div>
-    <hr></hr>
+    
   </> 
   )
 }

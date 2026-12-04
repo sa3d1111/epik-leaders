@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    background-color: #F8FAFC;
+}
+#apropos h1{
+    text-align: center;
+    color: #D91E2A;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 30px;
+    font-weight: bold, 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}

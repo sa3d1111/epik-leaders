@@ -2,10 +2,8 @@ body{
     margin: 0;
     background-color: #F4F7FA;
 }
-hr{
-    font-size: 2px;
-    border: 3;
-    color: white;
-    padding: auto;
-    margin: auto;
+hr {
+    border: 0;
+    border-top: 1px solid white;
+    margin: 0;
 }

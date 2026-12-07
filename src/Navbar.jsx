@@ -2,7 +2,7 @@ import React from 'react'
 import './styles/navbar.css'
 function Navbar() {
   const Navlinks = [
-    {nom : "Acceuil", href : "#"},
+    {nom : "Accueil", href : "#"},
     {nom : "À propos", href : "#apropos"},
     {nom : "Evenements", href : "#events"},
     {nom : "Bureau", href : "#"},

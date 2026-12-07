@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+#events{
+     background: linear-gradient(180deg, #003B5C 0%, #002942 100%);
+     min-height: 100vh;
+     padding: 96px 40px;
+     scroll-margin-top: 88px;
+     box-sizing: border-box;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: flex-start;
+     overflow: hidden;
+}
+#events h1{
+    font-family: 'Montserrat',sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    color : #FF4D58;
+    text-align: center;
+    text-shadow: black;
+}
+#events h2{
+    font-family: 'Montserrat',sans-serif;
+    font-size: 40px;
+    text-align: center;
+    font-weight: 700;
+    color: white;
+    margin: 4px 0 16px;
+    line-height: 1.2;
+}
+#events p{
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    color : #CBD5E1;
+    font-size: 20px;
+    line-height: 1.65;
+    max-width: 720px;
+    margin-top: -7px;
+}

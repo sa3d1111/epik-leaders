@@ -8,11 +8,11 @@ function AproposSection() {
   ]
   const [active, setActive] = useState(null)
   const handleMouseEnter = (id) => {
-        setActive(id);
-  };
+        setActive(id)
+  }
   const handleMouseLeave = () => {
-        setActive(null);
-};
+        setActive(null)
+}
   return (
     <section id='apropos'>
       <div className='apropos-inner'> 

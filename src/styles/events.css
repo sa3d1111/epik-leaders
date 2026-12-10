@@ -40,3 +40,33 @@
     max-width: 720px;
     margin-top: -7px;
 }
+img{
+    display: block;
+    width: 412px;
+}
+.image6{
+    height: 515px;
+}
+.img1,.img2,.img3,.img4,.img5,.img6{
+    cursor: pointer;
+    border: none;
+    /*border: 1px solid red;*/
+    border-radius: 5px;
+}
+.grid-event{
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+    margin-top: 15px;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+.active-event{
+    background-color: #FFFFFF;
+    /*border-color: #D91E2A;*/
+    border-left: 4px solid #D91E2A;
+    transform: translateX(6px);
+    /*box-shadow: 0 5px 15px rgb(0, 106, 255);*/
+}

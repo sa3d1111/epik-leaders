@@ -3,7 +3,7 @@
 
 #apropos { 
     background-color: linear-gradient(180deg, #F8FAFC 0%, #E2E8F0 100%);
-    min-height: 120vh;
+    min-height: 100vh;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
@@ -139,9 +139,9 @@
 .active{
     background-color: #FFFFFF;
     border-color: #D91E2A;
-    border-top: 9px solid #D91E2A;
+    border-top: 4px solid #D91E2A;
     transform: translateY(-6px);
-    box-shadow: 0 14px 28px rgb(0, 106, 255);
+    /*box-shadow: 0 14px 28px rgb(0, 106, 255);*/
 }
 
 

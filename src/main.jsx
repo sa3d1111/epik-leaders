@@ -5,11 +5,18 @@ import './styles/main.css'
 import HeroSection from './HeroSection.jsx'
 import AproposSection from './AproposSection.jsx'
 import Events from './Events.jsx'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import Bureau from './Bureau.jsx'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Navbar />
-    <HeroSection />
-    <AproposSection />
-    <Events />
+      <BrowserRouter>
+         <Navbar />
+         <Routes>
+            <Route path='/' element={<HeroSection />}></Route>
+            <Route path='/about' element={<AproposSection />}></Route>
+            <Route path='/events' element={<Events />}></Route>
+            <Route path ='/bureau' element={<Bureau />}></Route>
+         </Routes>
+      </BrowserRouter>
   </StrictMode>,
 )

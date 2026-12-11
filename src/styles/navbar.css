@@ -13,7 +13,7 @@
     justify-content: space-between;
 
 }
-.navbar h1,p{
+.navbar h1,p ,.link-font{
     font-family: 'Inter';
     font-weight: 500;
     font-size: 21px;
@@ -46,7 +46,7 @@
     margin: 0 ;
     padding: 0 20px;
     align-items: center;
-    display: flex;
+    display: inline-block;
     background-color :#D91E2A;
     border-radius: 12px;
     cursor: pointer;

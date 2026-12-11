@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import './styles/events.css'
+import { Link } from 'react-router-dom'
 function Events() {
   const images = [
     {name : "image1",src : "./src/images/photos/photo1.jpg", id:1},
@@ -29,6 +30,13 @@ function Events() {
             </div>
           )})
         }
+      </div>
+      
+      <div className='to-bureau'>
+        <h1>Pour Voir Le BUREAU EXÉCUTIF De Epik Leaders</h1>
+        <div className="btn-bureau">
+          <Link to='/bureau' className='link' >Cliquer ICI</Link>
+        </div>
       </div>
     </section>
   )

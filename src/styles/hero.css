@@ -58,7 +58,7 @@
     font-family: 'Inter';
     font-size: '20px';
 }
-.btn-hero h2{
+.btn-hero .event,.plus{
     font-family: 'Inter', sans-serif;
     font-size: 16px;
     font-weight: 600;

@@ -4,7 +4,7 @@
      background: linear-gradient(180deg, #003B5C 0%, #002942 100%);
      min-height: 100vh;
      padding: 96px 40px;
-     scroll-margin-top: 88px;
+     margin-top: 60px;
      box-sizing: border-box;
      display: flex;
      flex-direction: column;
@@ -69,4 +69,33 @@ img{
     border-left: 4px solid #D91E2A;
     transform: translateX(6px);
     /*box-shadow: 0 5px 15px rgb(0, 106, 255);*/
+}
+.to-bureau{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.to-bureau h1{
+    color: #D91E2A;
+}
+.link {
+    
+    margin: 0 ;
+    color: white;
+    padding: 14px 32px;
+    font-size: 25px;
+    font-family: 'Montserrat',sans-serif;
+    font-weight: 600;
+    display: inline-block;
+    background-color :#D91E2A;
+    border-radius: 12px;
+    cursor: pointer;
+    text-decoration: none ;
+    text-align: center;
+}
+.link:hover{
+    background-color: rgba(255, 255, 255, 0.1) ;
+    border-color: #FFFFFF;
 }

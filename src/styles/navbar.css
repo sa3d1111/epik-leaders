@@ -44,24 +44,24 @@
 }
 .btn {
     margin: 0 ;
-    padding: 0 20px;
+    padding: 0 16px;
     align-items: center;
     display: inline-block;
     background-color :#D91E2A;
     border-radius: 12px;
     cursor: pointer;
 }
-.btn p{
+.btn h1{
     font-size: 15px; 
     font-weight: 600;
 }
-.btn a:hover{
+.btn:hover{
     color: white;
 }
 .btn:hover{
     background-color : #B51620
 }
-.btn h1{
+.btn {
     color: white;
     text-align: center;
 }

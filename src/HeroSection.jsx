@@ -1,7 +1,10 @@
 import React from 'react'
 import './styles/hero.css'
 import { Link } from 'react-router-dom'
+import { useEffect } from 'react'
 export default function HeroSection() {
+  useEffect(()=>{
+  document.title = "Epik Leaders - FSBM"},[])
   return (
     <div className='hero-section'>
         <div className="badge">

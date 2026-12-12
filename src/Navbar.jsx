@@ -7,7 +7,7 @@ function Navbar() {
     {nom : "À propos", to : "/about"},
     {nom : "Evenements", to : "/events"},
     {nom : "Bureau", to : "/bureau"},
-    {nom : "Contact", to : "#"},
+    {nom : "Contact", to : "/contact"},
   ]
   return (
   <>  
@@ -19,11 +19,8 @@ function Navbar() {
         
       </div>
         
-        <div className="btn">
-           <p className='btn-hover'>
-             <a href='#'>Nous Rejoindre</a>
-           </p>
-        </div>
+           
+      <Link to='/contact' className='btn'><h1>Nous Rejoindre</h1></Link>
     </div>
     
   </> 

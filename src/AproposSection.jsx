@@ -1,6 +1,9 @@
-import React, { useState } from 'react'
+import React, { useState,useEffect } from 'react'
 import './styles/apropos.css'
 function AproposSection() {
+  useEffect(() => {
+    document.title = "À propos";
+  }, [])
   const Cards = [
     {titre : "Connecter", desc : "Créer un réseau dynamique et solidaire entre les étudiants de la FSBM à travers des rencontres, échanges et débats.", id : "card1"},
     {titre : "Inspirer", desc : "Organiser des conférences, ateliers et talks inspirants pour développer le leadership, l'esprit critique et l'art oratoire.",id : "card2"},

@@ -1,7 +1,10 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import './styles/events.css'
 import { Link } from 'react-router-dom'
+
 function Events() {
+  useEffect(()=>{
+  document.title = "ÉVÉNEMENTS "},[])
   const images = [
     {name : "image1",src : "./src/images/photos/photo1.jpg", id:1},
     {name : "image2",src : "./src/images/photos/photo2.jpg", id:2},

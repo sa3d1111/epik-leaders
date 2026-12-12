@@ -60,7 +60,7 @@
     rgba(10, 29, 55, 0.28) 0%,
     rgba(10, 29, 55, 0.62) 55%,
     rgba(10, 29, 55, 0.84) 100%),
-    url('/images/photos/card1.webp');
+    url('/src/images/photos/card1.webp');
     position: relative;
     overflow: hidden;
     background-size: cover;
@@ -74,7 +74,7 @@
   rgba(10, 29, 55, 0.28) 0%,
   rgba(10, 29, 55, 0.62) 55%,
   rgba(10, 29, 55, 0.84) 100%),
-    url('/images/photos/card2.jpg');
+    url('/src/images/photos/card2.jpg');
     position: relative;
     overflow: hidden;
     background-size: cover;
@@ -88,7 +88,7 @@
   rgba(10, 29, 55, 0.28) 0%,
   rgba(10, 29, 55, 0.62) 55%,
   rgba(10, 29, 55, 0.84) 100%),
-    url('/images/photos/card3.jpg');
+    url('/src/images/photos/card3.jpg');
     position: relative;
     overflow: hidden;
     background-size: cover;

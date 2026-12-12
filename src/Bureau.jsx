@@ -1,5 +1,6 @@
 import React, { useState,useEffect } from 'react'
 import './styles/bureau.css'
+import profile from './images/photos/profile.jpg'
 function Bureau() {
   useEffect(() => {
     document.title = "Bureau Exécutif";
@@ -61,7 +62,7 @@ function Bureau() {
       <div className='grid-bureau'>
         {bureau.map(member=>(
           <div className={`member${member.id} ${pointed === `member${member.id}`?'active-member':"" }`} onMouseEnter={()=>handleEnter(`member${member.id}`)} onMouseLeave={handleLeave}>
-            <img  src='/src/images/photos/profile.jpg'></img>
+            <img  src={profile}></img>
             <h1>{member.name}</h1>
             <p>{member.role}</p>
           </div>

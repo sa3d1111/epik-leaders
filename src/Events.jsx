@@ -6,12 +6,12 @@ function Events() {
   useEffect(()=>{
   document.title = "ÉVÉNEMENTS "},[])
   const images = [
-    {name : "image1",src : "./src/images/photos/photo1.jpg", id:1},
-    {name : "image2",src : "./src/images/photos/photo2.jpg", id:2},
-    {name : "image3",src : "./src/images/photos/photo3.jpg", id:3},
-    {name : "image4",src : "./src/images/photos/photo4.jpg", id:4},
-    {name : "image5",src : "./src/images/photos/photo5.jpg", id:5},
-    {name : "image6",src : "./src/images/photos/photo6.jpg", id:6}
+    {name : "image1",src : "/images/photos/photo1.jpg", id:1},
+    {name : "image2",src : "/images/photos/photo2.jpg", id:2},
+    {name : "image3",src : "/images/photos/photo3.jpg", id:3},
+    {name : "image4",src : "./images/photos/photo4.jpg", id:4},
+    {name : "image5",src : "/images/photos/photo5.jpg", id:5},
+    {name : "image6",src : "/images/photos/photo6.jpg", id:6}
   ]
   const [active_event,setActiveEv] = useState(null)
   const handleMouseEnter = e =>{

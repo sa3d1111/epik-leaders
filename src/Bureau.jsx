@@ -61,7 +61,7 @@ function Bureau() {
       <div className='grid-bureau'>
         {bureau.map(member=>(
           <div className={`member${member.id} ${pointed === `member${member.id}`?'active-member':"" }`} onMouseEnter={()=>handleEnter(`member${member.id}`)} onMouseLeave={handleLeave}>
-            <img  src='./src/images/photos/profile.jpg'></img>
+            <img  src='/images/photos/profile.jpg'></img>
             <h1>{member.name}</h1>
             <p>{member.role}</p>
           </div>

@@ -1,17 +1,23 @@
 import React, { useEffect, useState } from 'react'
 import './styles/events.css'
 import { Link } from 'react-router-dom'
+import photo1 from './images/photos/photo1.jpg'
+import photo2 from './images/photos/photo2.jpg'
+import photo3 from './images/photos/photo3.jpg'
+import photo4 from './images/photos/photo4.jpg'
+import photo5 from './images/photos/photo5.jpg'
+import photo6 from './images/photos/photo6.jpg'
 
 function Events() {
   useEffect(()=>{
   document.title = "ÉVÉNEMENTS "},[])
   const images = [
-    {name : "image1",src : "/src/images/photos/photo1.jpg", id:1},
-    {name : "image2",src : "/src/images/photos/photo2.jpg", id:2},
-    {name : "image3",src : "/src/images/photos/photo3.jpg", id:3},
-    {name : "image4",src : "/src/images/photos/photo4.jpg", id:4},
-    {name : "image5",src : "/src/images/photos/photo5.jpg", id:5},
-    {name : "image6",src : "/src/images/photos/photo6.jpg", id:6}
+    {name : "image1",src : photo1, id:1},
+    {name : "image2",src : photo2, id:2},
+    {name : "image3",src : photo3, id:3},
+    {name : "image4",src : photo4, id:4},
+    {name : "image5",src : photo5, id:5},
+    {name : "image6",src : photo6, id:6}
   ]
   const [active_event,setActiveEv] = useState(null)
   const handleMouseEnter = e =>{

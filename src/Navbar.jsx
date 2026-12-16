@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import './styles/navbar.css'
 import { Link } from 'react-router-dom'
+import Logo from './images/logo/logo.png'
 function Navbar() {
   const [open, setOpen] = useState(false)
   const Navlinks = [
@@ -13,7 +14,7 @@ function Navbar() {
   return (
   <>  
     <div className='navbar'>
-      <img className='logo' src='./src/images/logo/logo.png' alt="Logo"></img>
+      <img className='logo' src={Logo} alt="Logo"></img>
       <div className={`nav-links ${open ? 'open' : ''}`}>
         {Navlinks.map((link)=>( <Link key={link.to} to={link.to} className='link-font' onClick={() => setOpen(false)}>{link.nom}</Link> 
         ))} 

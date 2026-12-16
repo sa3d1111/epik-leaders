@@ -8,6 +8,7 @@ import Events from './Events.jsx'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Bureau from './Bureau.jsx'
 import Contact from './Contact.jsx'
+import './styles/mobile.css'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
       <BrowserRouter>

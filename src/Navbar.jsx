@@ -1,7 +1,8 @@
-import React from 'react'
+import React, { useState } from 'react'
 import './styles/navbar.css'
 import { Link } from 'react-router-dom'
 function Navbar() {
+  const [open, setOpen] = useState(false)
   const Navlinks = [
     {nom : "Accueil", to : "/"},
     {nom : "À propos", to : "/about"},
@@ -13,14 +14,22 @@ function Navbar() {
   <>  
     <div className='navbar'>
       <img className='logo' src='./src/images/logo/logo.png' alt="Logo"></img>
-      <div className='nav-links'>
-        {Navlinks.map((link)=>( <Link to={link.to} className='link-font'>{link.nom}</Link> 
+      <div className={`nav-links ${open ? 'open' : ''}`}>
+        {Navlinks.map((link)=>( <Link key={link.to} to={link.to} className='link-font' onClick={() => setOpen(false)}>{link.nom}</Link> 
         ))} 
         
       </div>
         
            
-      <Link to='/contact' className='btn'><h1>Nous Rejoindre</h1></Link>
+      <Link to='/contact' className='btn' onClick={() => setOpen(false)}><h1>Nous Rejoindre</h1></Link>
+      <button
+        className={`menu-toggle ${open ? 'open' : ''}`}
+        onClick={() => setOpen(!open)}
+        aria-label='Menu'
+        aria-expanded={open}
+      >
+        <span></span><span></span><span></span>
+      </button>
     </div>
     
   </> 

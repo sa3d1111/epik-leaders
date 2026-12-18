@@ -36,7 +36,7 @@ Epik-Leaders/
 
 ## Fonctionnalités et logique technique
 
-- **Navigation :** Routes et ancres vers les sections principales (`Accueil`, `À propos`, `Événements`, `Contact`).
+- **Navigation :** Routes et ancres vers les sections principales (`Accueil`, `À propos`, `Événements`, `Bureau`,`Contact`).
 - **Formulaire de contact :** Centralisation des champs dans un objet `formData` (`nom`, `email`, `sujet`, `message`) avec mise à jour contrôlée (`handleChange`) et préparation à l'envoi vers une API/backend.
 - **Suivi d'état :** Utilisation de `useEffect` sur les collections/états dédiés (ex. persistance locale ou file d'envoi) sans déclencher d'effets à chaque frappe.
 - **Responsive mobile :** Adaptation des grilles, typographies et espacements via `mobile.css` importé en fin de chaîne de styles.
@@ -44,8 +44,8 @@ Epik-Leaders/
 ## Installation et exécution
 
 ```bash
-git clone [https://github.com/sa3d1111/Epik-Leaders.git](https://github.com/sa3d1111/Epik-Leaders.git)
-cd Epik-Leaders
+git clone [https://github.com/sa3d1111/epik-leaders.git](https://github.com/sa3d1111/epik-leaders.git)
+cd epik-leaders
 npm install
 npm run dev
 ```
@@ -59,4 +59,4 @@ npm run preview
 
 ## Auteur
 
-**Saad Benbahi** — Étudiant en Informatique Appliquée, Faculté des Sciences Ben M'Sick (FSBM), Casablanca.
+**Saad Benbahi** 

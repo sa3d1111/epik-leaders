@@ -14,7 +14,7 @@ Site web officiel de l'association **Epik Leaders** à la Faculté des Sciences 
 ## Architecture du projet
 
 ```text
-Epik-Leaders/
+epik-leaders/
 ├── public/
 ├── src/
 │   ├── components/

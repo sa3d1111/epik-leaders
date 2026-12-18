@@ -14,25 +14,7 @@ Site web officiel de l'association **Epik Leaders** à la Faculté des Sciences 
 ## Architecture du projet
 
 ```text
-Epik-Leaders/
-├── public/
-├── src/
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   ├── HeroSection.jsx
-│   │   ├── AproposSection.jsx
-│   │   ├── Events.jsx
-│   │   ├── Bureau.jsx
-│   │   ├── Contact.jsx
-│   │   └── Footer.jsx
-│   ├── styles/
-│   │   └── mobile.css
-│   ├── App.jsx
-│   └── main.jsx
-├── index.html
-├── package.json
-└── README.md
-```
+
 
 ## Fonctionnalités et logique technique
 
